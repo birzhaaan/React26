@@ -408,12 +408,14 @@ button.ghost {
 
 .layout {
   display: grid;
+  grid-auto-columns: minmax(0, 1fr);
   grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
   gap: 16px;
   align-items: start;
 }
 
 .panel {
+  min-width: 0;
   padding: 18px;
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -433,6 +435,7 @@ button.ghost {
 }
 
 .side {
+  min-width: 0;
   display: flex;
   flex-direction: column;
   gap: 16px;
@@ -1118,12 +1121,25 @@ button.ghost {
 @media (max-width: 360px) {
   .table-head,
   .table-row {
-    grid-template-columns: 40px minmax(0, 1fr) 30px 36px;
+    grid-template-columns: 34px minmax(0, 1fr) 22px 30px 32px;
+    gap: 4px;
+    padding: 0 6px;
   }
 
-  .table-head .col-num:nth-of-type(2),
-  .table-row .col-num:nth-of-type(2) {
-    display: none;
+  .table-head {
+    font-size: 10px;
+  }
+
+  .col-num {
+    font-size: 12px;
+  }
+
+  .col-num.pts {
+    font-size: 14px;
+  }
+
+  .col-pos b {
+    font-size: 13px;
   }
 }
 
