@@ -1,0 +1,47 @@
+{
+  "name": "Dastarkhan — Meal Plan Studio",
+  "short_name": "Dastarkhan",
+  "description": "Plan a week of meals from 159 recipes and get one consolidated shopping list.",
+  "id": "/React26/Endterm/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#14110e",
+  "theme_color": "#14110e",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["food", "lifestyle", "productivity"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Browse recipes",
+      "short_name": "Recipes",
+      "url": "./#/recipes"
+    },
+    {
+      "name": "My plans",
+      "short_name": "Plans",
+      "url": "./#/plans"
+    }
+  ]
+}
