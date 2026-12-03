@@ -1,0 +1,25 @@
+rules_version = '2';
+
+// Security rules for Dastarkhan.
+//
+// Every document lives under users/{uid}/..., and the only account allowed to
+// read or write that subtree is the signed-in user whose uid matches. This is
+// what actually prevents one user from reading another user's plans — a
+// protected React route alone secures nothing, because the database is reached
+// directly from the client.
+//
+// Publish with:  Firebase console → Firestore Database → Rules → Publish
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    match /users/{userId}/{document=**} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Everything else is closed.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
